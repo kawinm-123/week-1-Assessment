@@ -1,9 +1,9 @@
 id,name,department,salary,city
-1.Arun,Sales,50000,Chennai
-2.Priys,HR,45000,Chennai
-3.Rahul,IT,80000,Bangalore
-4.Divya,IT,75000,Chennai
-5.Karthik,Finance,90000,Mumbai
-6.Meera,Sales,55000,Bangalore
-7.Suresh,IT,65000,Chennai
-8.Anitha,HR,48000,Mumbai
+1,Arun,Sales,50000,Chennai
+2,Priys,HR,45000,Chennai
+3,Rahul,IT,80000,Bangalore
+4,Divya,IT,75000,Chennai
+5,Karthik,Finance,90000,Mumbai
+6,Meera,Sales,55000,Bangalore
+7,Suresh,IT,65000,Chennai
+8,Anitha,HR,48000,Mumbai
