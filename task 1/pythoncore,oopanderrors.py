@@ -49,10 +49,11 @@ except InvalidSalaryError as e:
      print(f"Error: {e}")
 finally:
      print("Validation finished")
-                     
+
 
 
 
                
     
+
 
