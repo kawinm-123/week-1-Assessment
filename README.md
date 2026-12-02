@@ -1,4 +1,5 @@
-# week-1-Assessment:
+
+week-1-Assessment:
 
  HR Data Analysis
 
@@ -13,4 +14,4 @@ SUMMARY OF FINDINGS
 - Analyzed 8 employees across sales,HR,IT,and Finance.
 - Finance has the highest average salary(90000),followed by IT (73333).
 - IT has largest team headcount (3 employess).
-- Half of the workforce(4 of 8 employess)is based in chennai
+- Half of the workforce(4 of 8 employess)is based in chennai.
